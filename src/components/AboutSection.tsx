@@ -32,7 +32,7 @@ export default function AboutSection() {
   ];
 
   const highlights = [
-    "Traces dating back to 1996 with over 28 years of unbroken courtroom experience",
+    "Traces dating back to 1992 with over 34 years of unbroken courtroom experience",
     "Specialized mastery in Civil Laws, Settlement, Land Revenue & Colonization",
     "Representation spanning the Supreme Court of Pakistan, High Courts, and Special Statutory Tribunals",
     "Full-spectrum contract and legislative drafting for corporations, banks, and government sectors",
@@ -40,7 +40,7 @@ export default function AboutSection() {
   ];
 
   return (
-    <section id="about" className="py-24 lg:py-28 bg-ivory border-b border-champagne">
+    <section id="about" className="py-24 lg:py-34 bg-ivory border-b border-champagne">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
@@ -88,7 +88,7 @@ export default function AboutSection() {
                     Mian Mohammad Hanif
                   </h4>
                   <p className="text-[11px] font-serif text-gold font-bold">
-                    Founder & Senior Associate • 28+ Years Civil Law Specialist
+                    Founder & Senior Associate • 34+ Years Civil Law Specialist
                   </p>
                 </div>
                 <div className="hidden sm:block text-right">
@@ -157,10 +157,10 @@ export default function AboutSection() {
             <div className="bg-charcoal text-ivory rounded-lg p-6 border-2 border-gold/40 shadow-lg text-center space-y-3">
               <Award className="w-8 h-8 text-gold mx-auto" />
               <h4 className="font-serif text-lg font-bold text-ivory">
-                28+ Years of Legal Heritage
+                34+ Years of Legal Heritage
               </h4>
               <p className="text-champagne/80 text-xs font-sans">
-                Advising semi-government, government bodies, commercial banks, and private sector enterprises since 1996.
+                Advising semi-government, government bodies, commercial banks, and private sector enterprises since 1992.
               </p>
               <a
                 href="#contact"

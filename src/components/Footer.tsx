@@ -27,12 +27,12 @@ export default function Footer() {
                 MIAN MOHAMMAD HANIF
               </span>
               <span className="block text-[11px] font-serif uppercase tracking-widest text-gold font-bold">
-                Law Associates • Est. 1996
+                Law Associates • Est. 1992
               </span>
             </div>
 
             <p className="text-champagne/80 text-xs leading-relaxed font-sans">
-              Serving individuals, semi-government & government bodies, and commercial enterprises with persistent enthusiasm, integrity, and highest professional dedication for over 28 years.
+              Serving individuals, semi-government & government bodies, and commercial enterprises with persistent enthusiasm, integrity, and highest professional dedication for over 34 years.
             </p>
 
             <div className="pt-2 text-ivory space-y-2 text-xs font-sans">
@@ -144,7 +144,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-between text-champagne/70 text-[11px] gap-4 font-sans">
           <div>
-            &copy; {new Date().getFullYear()} Mian Mohammad Hanif Law Associates. Traces in 1996. All rights reserved.
+            &copy; {new Date().getFullYear()} Mian Mohammad Hanif Law Associates. Traces in 1992. All rights reserved.
           </div>
           <div className="flex items-center space-x-4">
             <Link href="/about" className="hover:text-ivory">Privacy Disclosures</Link>
