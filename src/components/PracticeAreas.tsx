@@ -35,6 +35,13 @@ import {
   CheckCircle2,
 } from "lucide-react";
 
+const HIDDEN_PRACTICE_IDS: readonly string[] = [
+  "international-law",
+  "arbitration-laws",
+  "aviation-laws",
+  "patents-law",
+];
+
 const ICON_MAP: Record<string, React.ElementType> = {
   Landmark,
   MapPin,
@@ -67,6 +74,7 @@ export default function PracticeAreas() {
 
   const filteredPractices = useMemo(() => {
     return PRACTICE_AREAS.filter((area) => {
+      if (HIDDEN_PRACTICE_IDS.includes(area.id)) return false;
       const matchesCategory =
         selectedCategory === "All Practices" || area.category === selectedCategory;
       const q = searchQuery.toLowerCase().trim();
