@@ -29,11 +29,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Mian Mohammad Hanif Law Associates | Advocates & Legal Consultants (Est. 1996)",
+    default: "Mian Mohammad Hanif Law Associates | Advocates & Legal Consultants (Est. 1992)",
     template: "%s | Mian Mohammad Hanif Law Associates",
   },
   description:
-    "Preeminent Pakistani law firm founded in 1996 by Mian Mohammad Hanif. Over 28 years of specialized counsel in Civil Laws, Supreme Court advocacy, Board of Revenue Punjab (BOR), LESCO, Corporate, Tax, Land Revenue, and 22+ practice areas.",
+    "Preeminent Pakistani law firm founded in 1992 by Mian Mohammad Hanif. Over 34 years of specialized counsel in Civil Laws, Supreme Court advocacy, Board of Revenue Punjab (BOR), LESCO, Corporate, Tax, Land Revenue, and 22+ practice areas.",
   keywords: [
     "Mian Mohammad Hanif Law Associates",
     "Mian Mohammad Hanif lawyer",
@@ -65,9 +65,9 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Mian Mohammad Hanif Law Associates | Advocates & Legal Consultants (Est. 1996)",
+    title: "Mian Mohammad Hanif Law Associates | Advocates & Legal Consultants (Est. 1992)",
     description:
-      "Over 28 years of distinguished legal advocacy in Pakistan. Combined legal, financial, and technical credentials across 22+ practice disciplines.",
+      "Over 34 years of distinguished legal advocacy in Pakistan. Combined legal, financial, and technical credentials across 22+ practice disciplines.",
     url: siteUrl,
     siteName: "Mian Mohammad Hanif Law Associates",
     images: [
@@ -85,7 +85,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Mian Mohammad Hanif Law Associates | Advocates & Legal Consultants",
     description:
-      "Established 1996. Specialized advocacy across Civil Laws, Supreme Court, BOR Punjab, LESCO, and 22+ practice areas.",
+      "Established 1992. Specialized advocacy across Civil Laws, Supreme Court, BOR Punjab, LESCO, and 22+ practice areas.",
     images: ["/images/logo.png"],
   },
   robots: {
@@ -121,12 +121,12 @@ export default function RootLayout({
     logo: `${siteUrl}/images/logo.png`,
     image: `${siteUrl}/images/logo.png`,
     description: FIRM_DETAILS.intro,
-    foundingDate: "1996",
+    foundingDate: "1992",
     founder: {
       "@type": "Person",
       name: "Mian Mohammad Hanif",
       jobTitle: "Founder & Senior Associate",
-      description: "Senior associate with 28+ years experience specializing in Civil Laws with reported cases in Law Journals.",
+      description: "Senior associate with 34+ years experience specializing in Civil Laws with reported cases in Law Journals.",
     },
     telephone: FIRM_DETAILS.contacts.phone,
     email: FIRM_DETAILS.contacts.email,

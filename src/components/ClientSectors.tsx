@@ -84,7 +84,7 @@ export default function ClientSectors() {
               Seeking Specialized Counsel in Your Sector?
             </h4>
             <p className="text-charcoal-600 text-sm font-sans">
-              Our multidisciplinary advocates combine deep technical insight with over 28 years of rigorous courtroom advocacy.
+              Our multidisciplinary advocates combine deep technical insight with over 34 years of rigorous courtroom advocacy.
             </p>
           </div>
           <a

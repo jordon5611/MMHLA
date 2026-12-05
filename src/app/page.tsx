@@ -66,10 +66,10 @@ export default function Home() {
                 <div className="absolute inset-0 bg-gradient-to-t from-charcoal-950/90 via-charcoal-900/30 to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 text-ivory">
                   <span className="text-[10px] font-serif uppercase tracking-widest text-gold font-bold block">
-                    Established 1996
+                    Established 1992
                   </span>
                   <h4 className="font-serif text-lg font-bold">
-                    Over 28 Years of Distinguished Courtroom Practice
+                    Over 34 Years of Distinguished Courtroom Practice
                   </h4>
                 </div>
               </div>

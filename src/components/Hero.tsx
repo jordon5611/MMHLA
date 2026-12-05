@@ -30,7 +30,7 @@ export default function Hero() {
               {/* Heritage Badge */}
               <div className="inline-flex items-center space-x-2.5 px-4 py-1.5 rounded-full border border-gold/40 bg-charcoal-900/80 text-gold text-xs font-serif uppercase tracking-widest backdrop-blur-sm shadow-md">
                 <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse" />
-                <span className="font-semibold">Traces in 1996 • Over 28 Years of Heritage</span>
+                <span className="font-semibold">Traces in 1992 • Over 34 Years of Heritage</span>
               </div>
 
               {/* Main Headline */}
@@ -122,13 +122,13 @@ export default function Hero() {
                 <div className="py-6 grid grid-cols-2 gap-4">
                   <div className="border border-champagne p-3.5 rounded bg-ivory-card text-center">
                     <div className="font-serif text-3xl font-bold text-charcoal">
-                      <AnimatedCounter end={1996} duration={1500} />
+                      <AnimatedCounter end={1992} duration={1500} />
                     </div>
                     <div className="text-[11px] font-serif uppercase tracking-wider text-charcoal-500 font-semibold mt-0.5">Year Founded</div>
                   </div>
                   <div className="border border-champagne p-3.5 rounded bg-ivory-card text-center">
                     <div className="font-serif text-3xl font-bold text-gold">
-                      <AnimatedCounter end={28} suffix="+" duration={1800} />
+                      <AnimatedCounter end={34} suffix="+" duration={1800} />
                     </div>
                     <div className="text-[11px] font-serif uppercase tracking-wider text-charcoal-500 font-semibold mt-0.5">Years Experience</div>
                   </div>
@@ -228,7 +228,7 @@ export default function Hero() {
                 Reported Law Journal Cases
               </h3>
               <p className="text-charcoal-600 text-xs sm:text-sm leading-relaxed font-sans mb-4">
-                Over 28 years of court judgments reported in leading Law Journals upon judicial directions, reflecting decisive legal precedent and authoritative courtroom advocacy.
+                Over 34 years of court judgments reported in leading Law Journals upon judicial directions, reflecting decisive legal precedent and authoritative courtroom advocacy.
               </p>
               <Link href="/practice-areas" className="text-xs font-serif uppercase tracking-wider font-bold text-gold hover:text-gold-700 inline-flex items-center">
                 <span>Explore Legal Disciplines</span>

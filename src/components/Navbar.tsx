@@ -103,7 +103,7 @@ export default function Navbar() {
                   MIAN MOHAMMAD HANIF
                 </span>
                 <span className="block text-[11px] uppercase tracking-widest text-champagne font-medium">
-                  Law Associates • Est. 1996
+                  Law Associates • Est. 1992
                 </span>
               </div>
             </Link>

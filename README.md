@@ -1,4 +1,4 @@
-# Mian Mohammad Hanif Law Associates (Est. 1996)
+# Mian Mohammad Hanif Law Associates (Est. 1992)
 
 A modern, prestigious, responsive corporate law firm website built with **Next.js 14**, **Tailwind CSS**, and **TypeScript**, specifically designed for effortless, high-performance deployment on **Vercel**.
 
@@ -6,7 +6,7 @@ A modern, prestigious, responsive corporate law firm website built with **Next.j
 
 ## 🏛️ About The Firm
 
-* **Founder & Senior Associate**: Mian Mohammad Hanif (28+ years of legal excellence, Civil Law specialty).
+* **Founder & Senior Associate**: Mian Mohammad Hanif (34+ years of legal excellence, Civil Law specialty).
 * **Advocates**: Supreme Court & High Court Advocates conducting high-stakes litigation, regulatory advisory, and master contract drafting.
 * **Standing Counsel & Advisory Appointments**:
   * Board of Revenue Punjab (BOR) — Settlement & Rehabilitation Wing
