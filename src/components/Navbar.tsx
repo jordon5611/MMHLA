@@ -25,7 +25,6 @@ export default function Navbar() {
     { name: "About Us", href: "/about" },
     { name: "Practice Areas", href: "/practice-areas" },
     { name: "Associates", href: "/associates" },
-    { name: "Sectors", href: "/sectors" },
     { name: "Contact", href: "/contact" },
   ];
 
