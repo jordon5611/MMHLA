@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import Image from "next/image";
 import { Phone, ArrowRight, ShieldCheck, Scale, Award } from "lucide-react";
 import { FIRM_DETAILS } from "@/data/firmData";
@@ -47,13 +48,13 @@ export default function ParallaxBanner() {
             <span>Call Chambers: {FIRM_DETAILS.contacts.phone}</span>
           </a>
 
-          <a
-            href="#contact"
+          <Link
+            href="/contact"
             className="inline-flex items-center space-x-2 px-8 py-4 text-xs font-serif font-bold uppercase tracking-widest text-ivory hover:text-gold border border-gold/50 hover:border-gold rounded bg-charcoal-900/60 backdrop-blur-sm transition-all"
           >
             <span>Request Legal Consultation</span>
             <ArrowRight className="w-4 h-4" />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

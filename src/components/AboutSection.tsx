@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import Image from "next/image";
 import { Scale, ShieldCheck, Building2, BookOpen, CheckCircle, Award } from "lucide-react";
 import { FIRM_DETAILS } from "@/data/firmData";
@@ -162,12 +163,12 @@ export default function AboutSection() {
               <p className="text-champagne/80 text-xs font-sans">
                 Advising semi-government, government bodies, commercial banks, and private sector enterprises since 1992.
               </p>
-              <a
-                href="#contact"
+              <Link
+                href="/contact"
                 className="inline-block w-full py-2.5 text-xs font-serif uppercase tracking-widest font-bold text-charcoal bg-gold hover:bg-gold-400 rounded transition-colors"
               >
                 Schedule A Consultation
-              </a>
+              </Link>
             </div>
           </div>
         </div>

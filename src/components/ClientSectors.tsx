@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import { CLIENT_SECTORS } from "@/data/firmData";
 import {
   Zap,
@@ -87,13 +88,13 @@ export default function ClientSectors() {
               Our multidisciplinary advocates combine deep technical insight with over 34 years of rigorous courtroom advocacy.
             </p>
           </div>
-          <a
-            href="#contact"
+          <Link
+            href="/contact"
             className="inline-flex items-center space-x-2 px-6 py-3.5 rounded text-xs font-serif uppercase tracking-widest font-bold text-ivory bg-gold hover:bg-gold-600 transition-colors shadow-sm shrink-0"
           >
             <span>Discuss Legal Matter</span>
             <ArrowRight className="w-4 h-4" />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useMemo } from "react";
+import Link from "next/link";
 import {
   PRACTICE_AREAS,
   PRACTICE_CATEGORIES,
@@ -272,13 +273,13 @@ export default function PracticeAreas() {
                   >
                     Close
                   </button>
-                  <a
-                    href="#contact"
+                  <Link
+                    href="/contact"
                     onClick={() => setActiveModalPractice(null)}
                     className="flex-1 sm:flex-none px-5 py-2.5 rounded text-xs font-serif uppercase tracking-wider font-bold text-ivory bg-gold hover:bg-gold-600 transition-colors text-center shadow-sm"
                   >
                     Inquire On Matter
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

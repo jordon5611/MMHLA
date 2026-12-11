@@ -49,7 +49,7 @@ export const FIRM_DETAILS = {
   contacts: {
     phone: "+92 42 37350000",
     phoneSecondary: "+92 300 0000000",
-    email: "contact@haniflawassociates.com",
+    email: "contact@mmhlawassociates.com",
     consultationEmail: "counsel@haniflawassociates.com",
     whatsapp: "+923000000000",
     principalOffice: "Principal Chambers, Lahore, Punjab, Pakistan",

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { ASSOCIATES, Associate } from "@/data/firmData";
 import {
   Scale,
@@ -213,13 +214,13 @@ export default function AssociatesSection() {
                 >
                   Close Profile
                 </button>
-                <a
-                  href="#contact"
+                <Link
+                  href="/contact"
                   onClick={() => setSelectedAssociate(null)}
                   className="w-full sm:w-auto px-5 py-2.5 rounded text-xs font-serif uppercase tracking-wider font-bold text-ivory bg-gold hover:bg-gold-600 transition-colors text-center shadow-sm"
                 >
                   Schedule Chamber Meeting
-                </a>
+                </Link>
               </div>
             </div>
           </div>
