@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
+import PageLoader from "@/components/PageLoader";
 import { ASSOCIATES, PRACTICE_AREAS, FIRM_DETAILS } from "@/data/firmData";
 
 const inter = Inter({
@@ -170,6 +171,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen bg-ivory font-sans text-charcoal antialiased selection:bg-gold-500/20 selection:text-charcoal-900">
+        <PageLoader />
         <SmoothScroll />
         <Navbar />
         <main>{children}</main>

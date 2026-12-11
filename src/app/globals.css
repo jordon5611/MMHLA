@@ -91,3 +91,12 @@ body {
     border-color 0.35s ease,
     box-shadow 0.35s ease;
 }
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}

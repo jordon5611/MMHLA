@@ -163,8 +163,8 @@ export const ASSOCIATES: Associate[] = [
     practiceAreas: ["Banking Laws", "Taxation Laws", "Constitutional Law", "Labour & Service Laws", "Corporate Drafting & Agreements"],
   },
   {
-    id: "muhammad-waleed",
-    name: "Muhammad Waleed",
+    id: "mian-muhammad-waleed",
+    name: "Mian Muhammad Waleed",
     title: "Legal Associate",
     court: "Advocate",
     office: "Lahore Office",
