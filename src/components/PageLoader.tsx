@@ -3,55 +3,71 @@
 import React, { Suspense, useEffect, useRef, useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 
-function RouteProgressBar() {
+function RouteTransitionLoader() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const [visible, setVisible] = useState(false);
+  const [navigating, setNavigating] = useState(false);
+  const [fadingOut, setFadingOut] = useState(false);
   const [progress, setProgress] = useState(0);
-  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
-  const hideRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const safetyRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const startedAtRef = useRef<number>(0);
+  const progressTimerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const fadeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const hideTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const safetyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const currentUrlRef = useRef<string>("");
 
   const clearTimers = () => {
-    if (timerRef.current) clearInterval(timerRef.current);
-    if (hideRef.current) clearTimeout(hideRef.current);
-    if (safetyRef.current) clearTimeout(safetyRef.current);
-    timerRef.current = null;
-    hideRef.current = null;
-    safetyRef.current = null;
+    if (progressTimerRef.current) clearInterval(progressTimerRef.current);
+    if (fadeTimerRef.current) clearTimeout(fadeTimerRef.current);
+    if (hideTimerRef.current) clearTimeout(hideTimerRef.current);
+    if (safetyTimerRef.current) clearTimeout(safetyTimerRef.current);
+    progressTimerRef.current = null;
+    fadeTimerRef.current = null;
+    hideTimerRef.current = null;
+    safetyTimerRef.current = null;
   };
 
-  const finishProgress = () => {
+  const finishTransition = () => {
     clearTimers();
-    setProgress(100);
-    hideRef.current = setTimeout(() => {
-      setVisible(false);
-      setProgress(0);
-    }, 260);
+    const elapsed = Date.now() - startedAtRef.current;
+    const minVisibleMs = 320;
+    const remaining = Math.max(0, minVisibleMs - elapsed);
+
+    fadeTimerRef.current = setTimeout(() => {
+      setProgress(100);
+      setFadingOut(true);
+      hideTimerRef.current = setTimeout(() => {
+        setNavigating(false);
+        setFadingOut(false);
+        setProgress(0);
+      }, 240);
+    }, remaining);
   };
 
-  const startProgress = () => {
+  const startTransition = () => {
     clearTimers();
-    setVisible(true);
-    setProgress(18);
-    timerRef.current = setInterval(() => {
+    startedAtRef.current = Date.now();
+    setFadingOut(false);
+    setNavigating(true);
+    setProgress(25);
+
+    progressTimerRef.current = setInterval(() => {
       setProgress((prev) => {
         if (prev >= 88) return prev;
-        const step = prev < 50 ? 12 : prev < 75 ? 6 : 2;
-        return Math.min(88, prev + step);
+        return Math.min(88, prev + (prev < 60 ? 15 : 5));
       });
-    }, 120);
+    }, 90);
 
-    safetyRef.current = setTimeout(() => {
-      finishProgress();
-    }, 5000);
+    safetyTimerRef.current = setTimeout(() => {
+      finishTransition();
+    }, 4000);
   };
 
   useEffect(() => {
     const nextUrl = `${pathname}?${searchParams?.toString() || ""}`;
     if (currentUrlRef.current && currentUrlRef.current !== nextUrl) {
-      finishProgress();
+      finishTransition();
     }
     currentUrlRef.current = nextUrl;
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -79,7 +95,7 @@ function RouteProgressBar() {
         ) {
           return;
         }
-        startProgress();
+        startTransition();
       } catch {
         // Ignore malformed URLs
       }
@@ -93,18 +109,41 @@ function RouteProgressBar() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  if (!visible) return null;
+  if (!navigating) return null;
 
   return (
-    <div
-      aria-hidden="true"
-      className="fixed top-0 left-0 right-0 z-[100] h-[3px] pointer-events-none bg-transparent"
-    >
+    <>
+      {/* Top Gold Progress Bar */}
       <div
-        className="h-full bg-gradient-to-r from-gold-600 via-gold-400 to-champagne shadow-[0_0_10px_rgba(152,118,65,0.65)] transition-all duration-200 ease-out"
-        style={{ width: `${progress}%` }}
-      />
-    </div>
+        aria-hidden="true"
+        className="fixed top-0 left-0 right-0 z-[110] h-[4px] pointer-events-none bg-charcoal-900/40"
+      >
+        <div
+          className="h-full bg-gradient-to-r from-gold-500 via-gold-300 to-champagne shadow-[0_0_12px_rgba(216,201,174,0.85)] transition-all duration-200 ease-out"
+          style={{ width: `${progress}%` }}
+        />
+      </div>
+
+      {/* Branded Route Transition Overlay */}
+      <div
+        aria-hidden="true"
+        className={`fixed inset-0 z-[105] flex flex-col items-center justify-center bg-charcoal/95 backdrop-blur-sm transition-opacity duration-200 ease-out pointer-events-none ${
+          fadingOut ? "opacity-0" : "opacity-100"
+        }`}
+      >
+        <img
+          src="/images/logo-dark.png"
+          alt="Mian Mohammad Hanif Law Associates"
+          className="w-44 sm:w-52 h-auto object-contain animate-pulse"
+        />
+        <div className="mt-5 w-36 h-[2px] bg-charcoal-700 overflow-hidden rounded-full">
+          <div
+            className="h-full bg-gradient-to-r from-gold-600 via-gold-300 to-champagne transition-all duration-200 ease-out"
+            style={{ width: `${progress}%` }}
+          />
+        </div>
+      </div>
+    </>
   );
 }
 
@@ -140,13 +179,13 @@ export default function PageLoader() {
   return (
     <>
       <Suspense fallback={null}>
-        <RouteProgressBar />
+        <RouteTransitionLoader />
       </Suspense>
 
       {showSplash && (
         <div
           aria-hidden="true"
-          className={`fixed inset-0 z-[99] flex flex-col items-center justify-center bg-charcoal transition-opacity duration-500 ease-out ${
+          className={`fixed inset-0 z-[120] flex flex-col items-center justify-center bg-charcoal transition-opacity duration-500 ease-out ${
             fadingOut ? "opacity-0 pointer-events-none" : "opacity-100"
           }`}
         >
