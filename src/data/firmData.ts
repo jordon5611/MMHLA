@@ -162,6 +162,18 @@ export const ASSOCIATES: Associate[] = [
       "Advocate High Court actively handling Banking, Labour, Taxation, and Constitutional litigation. Possesses deep transactional and advisory experience in drafting bespoke agreements, joint venture contracts, and serving as in-house and corporate counsel for institutional clients.",
     practiceAreas: ["Banking Laws", "Taxation Laws", "Constitutional Law", "Labour & Service Laws", "Corporate Drafting & Agreements"],
   },
+  {
+    id: "muhammad-waleed",
+    name: "Muhammad Waleed",
+    title: "Legal Associate",
+    court: "Advocate",
+    office: "Lahore Office",
+    experience: "May 2022 – Present",
+    specialty: "Corporate, IP, Civil & Real Property Law",
+    summary:
+      "Advocate with hands-on experience across civil, corporate, and intellectual property law, from litigation to regulatory compliance. Holds an LLB from the University of the Punjab and a Postgraduate Diploma in Corporate Laws & Practice (PGDCLP), delivering practical, business-oriented legal solutions for companies and professionals.",
+    practiceAreas: ["Corporate & Commercial Law", "Intellectual Property", "Civil Litigation", "Real Property", "Regulatory Compliance", "Legal Advisory"],
+  },
 ];
 
 export const PRACTICE_CATEGORIES = [
